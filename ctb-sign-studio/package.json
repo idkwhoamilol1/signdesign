@@ -1,0 +1,25 @@
+{
+  "name": "ctb-sign-studio",
+  "version": "1.0.0",
+  "description": "Citybus & Cityflyer Bus Stop Sign Generator Studio with Local SQLite Member System, Verification Codes, RBAC, and Community Hub (Zero External Dependencies)",
+  "private": false,
+  "license": "MIT",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "stress": "node tests/stress.js",
+    "promote-admin": "node server.js --promote-admin"
+  },
+  "keywords": [
+    "citybus",
+    "cityflyer",
+    "hong-kong",
+    "bus-stop-sign",
+    "svg-generator",
+    "sqlite",
+    "zero-dependency"
+  ]
+}
